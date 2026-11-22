@@ -13,7 +13,7 @@ for instance in instances:
     if instance['State'] == "stopped":
         stopped_names.append(instance['Name'])
     elif instance['State'] == "running":
-        running_count = running_count + 1 
+        running_count = running_count + 1
 
 print(f"Checked {len(instances)} instances")
 print(f"Running: {running_count}")
